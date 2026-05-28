@@ -117,7 +117,7 @@
             return this._div;
         };
         title.update = function () {
-            this._div.innerHTML = '<h2>Infraestructura carretera y crecimiento económico en México: análisis de ruta</h2>';
+            this._div.innerHTML = '<h2>Determinación de rutas óptimas para infraestructura carretera mediante análisis multicriterio y ruta de menor costo en Aguascalientes, México.</h2>';
         };
         title.addTo(map);
         var abstract = new L.Control({'position':'bottomleft'});
@@ -132,7 +132,7 @@
             abstract.show = function () {
                 this._div.classList.remove("abstract");
                 this._div.classList.add("abstractUncollapsed");
-                this._div.innerHTML = 'Se analiza a nivel municipal la densidad de unidades económicas y la densidad de carreteras. Además, se evalua la aptitude del territorio y se proponen rutas para conectar un punto de origen con 3 puntos de destino en Aguascalientes.';
+                this._div.innerHTML = 'Se analiza a nivel estatal la densidad de unidades económicas y la densidad de carreteras. Además, se evalua la aptitud del territorio y se proponen rutas para conectar un punto de origen con 3 puntos de destino en Aguascalientes.';
         };
         abstract.addTo(map);
         var zoomControl = L.control.zoom({
